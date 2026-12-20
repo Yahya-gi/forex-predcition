@@ -1,0 +1,1 @@
+[{"version": "v001", "trained_at": "2026-12-19 17:44:15", "n_bars": 17290, "data_end": "2026-12-18 22:00", "best_model": "LSTM", "accuracy": 0.5393992163691772, "balanced_accuracy": 0.5239951327991877, "auc": 0.5255406438628732, "sharpe": -1.950748214582917, "trust": 65, "verdict": "\u00c0 AM\u00c9LIORER", "promoted": true, "reason": "Premier mod\u00e8le", "comparison": null}]
